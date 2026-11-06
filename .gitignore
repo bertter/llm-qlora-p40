@@ -1,0 +1,5 @@
+# LoRA weights exceed GitHub's 100 MB per-file limit (keep adapter_config.json only)
+adapters/**/*.safetensors
+*.zip
+__pycache__/
+*.pyc

@@ -1,0 +1,28 @@
+Map:   0%|          | 0/492 [00:00<?, ? examples/s]Map:   8%|▊         | 39/492 [00:00<00:01, 380.71 examples/s]Map:  17%|█▋        | 83/492 [00:00<00:01, 406.15 examples/s]Map:  26%|██▌       | 129/492 [00:00<00:00, 424.79 examples/s]Map:  35%|███▌      | 174/492 [00:00<00:00, 432.34 examples/s]Map:  48%|████▊     | 238/492 [00:00<00:00, 423.18 examples/s]Map:  58%|█████▊    | 283/492 [00:00<00:00, 429.17 examples/s]Map:  67%|██████▋   | 330/492 [00:00<00:00, 438.25 examples/s]Map:  81%|████████  | 397/492 [00:00<00:00, 436.36 examples/s]Map:  90%|████████▉ | 442/492 [00:01<00:00, 437.49 examples/s]Map: 100%|██████████| 492/492 [00:01<00:00, 403.21 examples/s]Map: 100%|██████████| 492/492 [00:01<00:00, 418.41 examples/s]
+val size 25
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:00<01:28,  4.88it/s]Loading weights:   4%|▎         | 16/434 [00:00<00:06, 63.83it/s]Loading weights:   9%|▉         | 39/434 [00:00<00:03, 122.55it/s]Loading weights:  13%|█▎        | 57/434 [00:00<00:02, 141.85it/s]Loading weights:  18%|█▊        | 76/434 [00:00<00:02, 156.80it/s]Loading weights:  23%|██▎       | 99/434 [00:00<00:01, 175.60it/s]Loading weights:  27%|██▋       | 118/434 [00:00<00:01, 179.04it/s]Loading weights:  32%|███▏      | 137/434 [00:00<00:01, 171.93it/s]Loading weights:  37%|███▋      | 160/434 [00:01<00:01, 184.81it/s]Loading weights:  42%|████▏     | 183/434 [00:01<00:01, 192.46it/s]Loading weights:  47%|████▋     | 203/434 [00:01<00:01, 190.60it/s]Loading weights:  51%|█████▏    | 223/434 [00:01<00:01, 183.81it/s]Loading weights:  56%|█████▌    | 244/434 [00:01<00:01, 186.58it/s]Loading weights:  62%|██████▏   | 267/434 [00:01<00:00, 192.90it/s]Loading weights:  66%|██████▌   | 287/434 [00:01<00:00, 189.84it/s]Loading weights:  71%|███████   | 307/434 [00:01<00:00, 182.17it/s]Loading weights:  76%|███████▌  | 328/434 [00:01<00:00, 184.71it/s]Loading weights:  81%|████████  | 351/434 [00:02<00:00, 189.53it/s]Loading weights:  85%|████████▌ | 370/434 [00:02<00:00, 186.05it/s]Loading weights:  90%|████████▉ | 389/434 [00:02<00:00, 175.78it/s]Loading weights:  95%|█████████▍| 412/434 [00:02<00:00, 184.19it/s]Loading weights: 100%|██████████| 434/434 [00:02<00:00, 173.63it/s]
+done 1/25
+done 2/25
+done 3/25
+done 4/25
+done 5/25
+done 6/25
+done 7/25
+done 8/25
+done 9/25
+done 10/25
+done 11/25
+done 12/25
+done 13/25
+done 14/25
+done 15/25
+done 16/25
+done 17/25
+done 18/25
+done 19/25
+done 20/25
+done 21/25
+done 22/25
+done 23/25
+done 24/25
+done 25/25

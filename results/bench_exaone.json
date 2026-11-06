@@ -1,0 +1,90 @@
+{
+ "base": {
+  "kobest_boolq": {
+   "sample_len": 200,
+   "acc,none": 0.85,
+   "acc_stderr,none": 0.025312121949531273,
+   "f1,none": 0.8492613807657522
+  },
+  "kobest_copa": {
+   "sample_len": 200,
+   "acc,none": 0.755,
+   "acc_stderr,none": 0.03048807329211421,
+   "f1,none": 0.7527687378591791
+  },
+  "kobest_hellaswag": {
+   "sample_len": 200,
+   "acc,none": 0.49,
+   "acc_stderr,none": 0.03543697072934367,
+   "f1,none": 0.4794190211109556,
+   "acc_norm,none": 0.595,
+   "acc_norm_stderr,none": 0.034798414450104016
+  },
+  "kobest_sentineg": {
+   "sample_len": 200,
+   "acc,none": 0.845,
+   "acc_stderr,none": 0.025654742819715245,
+   "f1,none": 0.8446854881134297
+  },
+  "kobest_wic": {
+   "sample_len": 200,
+   "acc,none": 0.595,
+   "acc_stderr,none": 0.03479841445010401,
+   "f1,none": 0.5806476663819212
+  },
+  "kmmlu": {
+   "sample_len": 900,
+   "acc,none": 0.3711111111111111,
+   "acc_stderr,none": 0.015849355799913596
+  },
+  "mmlu": {
+   "sample_len": 570,
+   "acc,none": 0.6877192982456141,
+   "acc_stderr,none": 0.01798661578857275
+  }
+ },
+ "tuned": {
+  "kobest_boolq": {
+   "sample_len": 200,
+   "acc,none": 0.855,
+   "acc_stderr,none": 0.024959766620478364,
+   "f1,none": 0.8549093183239524
+  },
+  "kobest_copa": {
+   "sample_len": 200,
+   "acc,none": 0.74,
+   "acc_stderr,none": 0.031093957143700276,
+   "f1,none": 0.7378768020969856
+  },
+  "kobest_hellaswag": {
+   "sample_len": 200,
+   "acc,none": 0.5,
+   "acc_stderr,none": 0.0354440602504168,
+   "f1,none": 0.49238356981157744,
+   "acc_norm,none": 0.605,
+   "acc_norm_stderr,none": 0.03465370682892271
+  },
+  "kobest_sentineg": {
+   "sample_len": 200,
+   "acc,none": 0.78,
+   "acc_stderr,none": 0.029365141882663287,
+   "f1,none": 0.7767857142857143
+  },
+  "kobest_wic": {
+   "sample_len": 200,
+   "acc,none": 0.525,
+   "acc_stderr,none": 0.035399727449764204,
+   "f1,none": 0.5223130106851037
+  },
+  "kmmlu": {
+   "sample_len": 900,
+   "acc,none": 0.37333333333333335,
+   "acc_stderr,none": 0.015975940324931017
+  },
+  "mmlu": {
+   "sample_len": 570,
+   "acc,none": 0.6701754385964912,
+   "acc_stderr,none": 0.018250861443657587
+  }
+ }
+}
